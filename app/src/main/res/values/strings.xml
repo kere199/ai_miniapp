@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AI</string>
+    <string name="hint">Ask something…</string>
+    <string name="send">Send</string>
+</resources>
